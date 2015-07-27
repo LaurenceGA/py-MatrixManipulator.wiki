@@ -1,4 +1,5 @@
 # Matrices
+Requires the vectors.py library.
 
 ***
 
