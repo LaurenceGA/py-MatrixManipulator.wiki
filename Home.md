@@ -1,6 +1,6 @@
 Welcome to the py-MatrixManipulator wiki!
 
-# Vectors
+# [Vectors](https://github.com/LaurenceGA/py-MatrixManipulator/wiki/Vectors)
 
 Supports vectors of any size (must have > 1 items, otherwise it would be a scalar)
 Basically a glorified list.
