@@ -2,6 +2,9 @@
 
 ***
 
+## Constructor
+    v = Vector(1, 2, 3, 4)
+
 ## Functions
 Vector components can be easily accessed and manipulated with the x, y, z and w functions.
 x, y, z and w are mapped to the first 4 components of the vector, provided they exist.
